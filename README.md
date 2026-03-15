@@ -72,6 +72,7 @@ The Three Laws influenced by ["CriticMarkup-toolkit"](https://github.com/CriticM
 	- [JSON](https://www.json.org/json-en.html)
 	- [TOML](https://toml.io/en/)
 	- [YAML](https://yaml.org/spec/)
+    - [ASCII separated values/USV](https://www.ietf.org/archive/id/draft-unicode-separated-values-01.html)
 
 - protocols ([rfc](https://www.rfc-editor.org/rfc/rfc-index.txt))
 	- [HTTP](https://www.rfc-editor.org/rfc/rfc9110)
