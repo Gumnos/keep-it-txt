@@ -32,7 +32,7 @@ The Three Laws influenced by ["CriticMarkup-toolkit"](https://github.com/CriticM
   - [katex](https://katex.org/)
   	- https://github.com/KaTeX/KaTeX
   - [mermaid.js](https://github.com/mermaid-js/mermaid)
-  - [graphviz](https://github.com/graphp/graphviz))
+  - [graphviz](https://github.com/graphp/graphviz)
   - [markvis](https://github.com/geekplux/markvis)
   - slides (see `bespoke` below)
   	- ex: [fusuma](https://github.com/hiroppy/fusuma)
